@@ -1,0 +1,10 @@
+1. Clone the repository.  
+2. Install required packages:
+
+
+3. Place `googleplaystore.csv` in the `data/` folder.  
+4. Open `notebooks/google_play_rating.ipynb` and run all cells to reproduce the EDA and model training.
+
+---
+
+This project can be extended by trying other models (Gradient Boosting, XGBoost), adding text‑based features from app descriptions, or building a simple API to serve predictions.  
